@@ -47,6 +47,8 @@ saturn/console.png: "Sega-Saturn-Console-Set-Mk1.png" by Evan-Amos, Public domai
 saturn/logo.png: "Sega Saturn USA logo.svg", Public domain, https://commons.wikimedia.org/wiki/File:Sega_Saturn_USA_logo.svg (trademark of its owner)
 dreamcast/console.png: "Dreamcast-Console-Set.png" by Evan-Amos, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Dreamcast-Console-Set.png
 dreamcast/logo.png: "Dreamcast logo NTSC.svg", Public domain, https://commons.wikimedia.org/wiki/File:Dreamcast_logo_NTSC.svg (trademark of its owner)
+pcengine/console.png: "PC-Engine-Console-Set.png" by Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:PC-Engine-Console-Set.png
+pcengine/logo.png: "PC engine logo red.svg", Public domain, https://commons.wikimedia.org/wiki/File:PC_engine_logo_red.svg (trademark of its owner)
 psx/console.png: "PSX-Console-wController.png" by Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:PSX-Console-wController.png
 psx/logo.png: "PlayStation logo and wordmark.svg", Public domain, https://commons.wikimedia.org/wiki/File:PlayStation_logo_and_wordmark.svg (trademark of its owner)
 ps2/console.png: "PS2-Fat-Console-Set.png" by Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:PS2-Fat-Console-Set.png
@@ -80,6 +82,7 @@ The 6-button pad of the Sega CD and the 32X is drawn from a photograph by Sinteg
 The Saturn control pad and the DualShock 2 are drawn from photographs by Alphathon (Wikimedia Commons, CC BY-SA 3.0),
 the DualShock 2's sticks also from one by PiaCarrot (Wikimedia Commons, CC BY-SA 3.0).
 The PlayStation controller is drawn from a photograph by Raizin (Wikimedia Commons, CC BY-SA 3.0).
+The PC Engine pad is drawn from a photograph by SACHEN (Wikimedia Commons, CC BY 3.0).
 The Android robot is reproduced or modified from work created and shared by Google and used according to terms
 described in the Creative Commons 3.0 Attribution License (https://creativecommons.org/licenses/by/3.0/).
 Android is a trademark of Google LLC.
