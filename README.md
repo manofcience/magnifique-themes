@@ -49,6 +49,8 @@ dreamcast/console.png: "Dreamcast-Console-Set.png" by Evan-Amos, CC BY-SA 3.0, h
 dreamcast/logo.png: "Dreamcast logo NTSC.svg", Public domain, https://commons.wikimedia.org/wiki/File:Dreamcast_logo_NTSC.svg (trademark of its owner)
 pcengine/console.png: "PC-Engine-Console-Set.png" by Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:PC-Engine-Console-Set.png
 pcengine/logo.png: "PC engine logo red.svg", Public domain, https://commons.wikimedia.org/wiki/File:PC_engine_logo_red.svg (trademark of its owner)
+pcenginecd/console.png: "NEC PC Engine CDROM2.jpg" by RetroEditor, CC BY 4.0, https://commons.wikimedia.org/wiki/File:NEC_PC_Engine_CDROM2.jpg (cut out and color-corrected for this theme)
+pcenginecd/logo.png: "PC engine logo red.svg", Public domain, https://commons.wikimedia.org/wiki/File:PC_engine_logo_red.svg, above the CD·ROM² wordmark from "Super CD-ROM2 logo.png" by 哥麿会, CC0, https://commons.wikimedia.org/wiki/File:Super_CD-ROM2_logo.png (traced and put together for this theme; trademarks of their owners)
 psx/console.png: "PSX-Console-wController.png" by Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:PSX-Console-wController.png
 psx/logo.png: "PlayStation logo and wordmark.svg", Public domain, https://commons.wikimedia.org/wiki/File:PlayStation_logo_and_wordmark.svg (trademark of its owner)
 ps2/console.png: "PS2-Fat-Console-Set.png" by Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:PS2-Fat-Console-Set.png
