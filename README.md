@@ -2,7 +2,7 @@
 
 Themes for Magnifique, an Android launcher for retro games. Get them in the app: Settings › Theming › Get themes.
 
-Each theme is a release here: its zip, up to four pictures and its credits. The theme files themselves aren't kept in the repo.
+Each theme is a release here: its zip, up to four pictures and its credits. Themes sent in for the store are also kept here as files, each in its own folder under `themes/` (see Submitting a theme, below).
 
 ## Magnifique Platforms
 
@@ -92,3 +92,49 @@ Names are set in Press Start 2P by CodeMan38 (cody@zone38.net), Copyright 2012 T
 licensed under the SIL Open Font License, Version 1.1 (https://openfontlicense.org).
 The font itself is not included; the names are images drawn with it.
 ```
+
+## Submitting a theme
+
+Anyone can send a theme for Magnifique's theme store. Themes sent in are kept here, each in its own folder under `themes/`, and published to the store once they've been checked.
+
+### What you need
+
+- A theme in Magnifique's format: a `theme.json`, the pictures it uses, and a `credits.txt` that says whose art it is and where it's from. The easiest way to make one is the Theme Studio in Magnifique for Mac (Settings › Theming › Make a theme).
+- Every file under 25 MB.
+- A free GitHub account (https://github.com/signup).
+
+### With the Theme Studio
+
+1. Open your theme in the Theme Studio and press **Submit to the store…**. Fix anything its check lists first.
+2. **Export folder…** makes a folder named after your theme's id, holding exactly what goes here.
+3. **Fork on GitHub** makes your own copy of this repo. You only need one: if you've forked it before, skip this (GitHub's page would make a second copy).
+4. Type your GitHub name and press **Open the upload page**. Drag your theme's folder onto the page, then press **Commit changes**. A theme with more than 100 files is exported in parts: upload each part the same way, one after the other.
+5. **Open the pull request** fills it in for you. Tick the boxes and press **Create pull request**.
+
+### By hand
+
+1. Press **Fork** at the top of this page, unless you've forked it before.
+2. In your copy, open the `themes` folder and choose **Add file › Upload files**. Drag in a folder named after your theme's id (lowercase letters, digits and hyphens, for example `new-stuff`) holding:
+   - `theme.json`, with your theme's `"id"`, name, author, version and description
+   - `credits.txt`
+   - the pictures `theme.json` uses, at the paths it uses
+   - one to four pictures for the store's card, `showcase-1.webp` to `showcase-4.webp`, 1280 × 720
+
+   GitHub's page takes up to 100 files at a time, each up to 25 MB.
+3. Press **Commit changes**, then **Contribute › Open pull request**, fill in the template and send it.
+
+### What happens next
+
+Your pull request is checked with the same rules as the Theme Studio's check, and the pictures are looked at. Once it's merged, the theme is published to the store. The store's zip is built from the files `theme.json` uses, so anything else in the folder stays out.
+
+### One theme at a time
+
+GitHub keeps one open pull request per branch of your copy, so wait until your pull request is merged before you send a different theme. Changes to the same theme while its pull request is open are fine: they're added to that pull request. Don't press **Update branch** on an open pull request: the merge commit it makes has to be checked by hand.
+
+### Updating your theme
+
+Send another pull request that changes your theme's folder, with a higher `version` in `theme.json`. Updates are taken from the GitHub account that first sent the theme. Your theme keeps its id even if you rename it, so everyone who installed it gets the update.
+
+### If you can't use a fork
+
+Host your theme's zip, its pictures and its credits somewhere public that gives https links (a GitHub release works), then use **Submit to the store… › Or send a link instead** in the Theme Studio. It checks your links and opens an issue here. Once your theme is accepted, its files are copied into this repo, so the store never depends on your links.
