@@ -172,6 +172,7 @@ Anyone can send a theme for Magnifique's theme store. Themes sent in are kept he
 
 - A theme in Magnifique's format: a `theme.json`, the pictures it uses, and a `credits.txt` that says whose art it is and where it's from. The easiest way to make one is the Theme Studio in Magnifique for Mac (Settings › Theming › Make a theme).
 - Every file under 25 MB.
+- Logos and text inside the Theme Studio's safe zone. Screens of other shapes crop each picture, and a picture without its 4:3, square and phone versions is cropped most.
 - A free GitHub account (https://github.com/signup).
 
 ### With the Theme Studio
