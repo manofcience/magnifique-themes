@@ -4,7 +4,7 @@ Themes for Magnifique, an Android launcher for retro games. Get them in the app:
 
 Each theme is a release here: its zip, up to four pictures and its credits. Themes sent in for the store are also kept here as files, each in its own folder under `themes/` (see Submitting a theme, below).
 
-The art in Stripes: Characters and Stripes: Full Art is official game art and belongs to its publishers; their credits below say where each piece comes from. These are fan-made themes, not affiliated with or endorsed by any of them. If you hold the rights to any of this art and want it removed, please open an issue.
+The art in Shape Blur, Stripes: Characters and Stripes: Full Art is official game art and belongs to its publishers; their credits below say where each piece comes from. These are fan-made themes, not affiliated with or endorsed by any of them. If you hold the rights to any of this art and want it removed, please open an issue.
 
 ## Magnifique Platforms
 
@@ -93,6 +93,41 @@ Android is a trademark of Google LLC.
 Names are set in Press Start 2P by CodeMan38 (cody@zone38.net), Copyright 2012 The Press Start 2P Project Authors,
 licensed under the SIL Open Font License, Version 1.1 (https://openfontlicense.org).
 The font itself is not included; the names are images drawn with it.
+```
+
+## Shape Blur
+
+A well-known character from each console on a rounded card, over the same picture blurred across the screen.
+
+```text
+Shape Blur, by manofcience: a well-known character from each platform on a rounded card, over the same picture blurred across the screen. All game artwork is official art that belongs to its owners. Platform names are lettered in Russo One (SIL Open Font License).
+
+- NES: Ryu, the Ninja Gaiden US box painting (Tecmo), Ninja Gaiden Wiki; the title above his head painted out.
+- Super Nintendo: Mega Man X, Mega Man X Legacy Collection art (Capcom; collection of the Super Nintendo games), Xbox store.
+- Game Boy: Link, The Legend of Zelda: Link's Awakening artwork (Nintendo), Zelda Wiki.
+- Game Boy Color: Suicune, Ken Sugimori's Pokémon Crystal artwork (Nintendo / Game Freak / The Pokémon Company); on northern lights and ice drawn for the theme.
+- Game Boy Advance: Samus, official Metroid: Zero Mission wallpaper (Nintendo), Metroid Wiki.
+- Nintendo 64: Mario, Super Mario 64 artwork (Nintendo), Super Mario Wiki.
+- Nintendo DS: Ashley, Trace Memory (Another Code: Two Memories) artwork (Nintendo / Cing), Cing Wiki; on handwriting drawn for the theme in Reenie Beanie and Nothing You Could Do (SIL Open Font License) and Rock Salt (Apache License 2.0).
+- Nintendo 3DS: Pit, Kid Icarus: Uprising artwork from Nintendo's E3 2011 press kit (Nintendo), Kid Icarus Wiki.
+- Sega Genesis: Sonic, the Sonic the Hedgehog box painting (Sega), Sonic Wiki.
+- Sega CD: Gillian Seed, the Snatcher US cover painting (Konami), LaunchBox Games Database.
+- Sega 32X: Knuckles, the Knuckles' Chaotix US cover painting (Sega), LaunchBox Games Database.
+- Sega Master System: Alex Kidd, the Alex Kidd in Miracle World Japanese cover (Sega), LaunchBox Games Database.
+- Sega Game Gear: Ristar, the Ristar cover painting (Sega), LaunchBox Games Database.
+- Sega Saturn: NiGHTS, official NiGHTS into Dreams artwork (Sega / Sonic Team).
+- Sega Dreamcast: Beat, Jet Set Radio art (Sega / Smilebit), Steam.
+- PC Engine / TurboGrafx-16: Zonk, PC Denjin (Air Zonk) artwork (Hudson Soft / Red), LaunchBox Games Database.
+- PC Engine CD / TurboGrafx-CD: the Lords of Thunder US cover painting (Hudson Soft / Red), LaunchBox Games Database.
+- PlayStation: Lara Croft, Tomb Raider I-III Remastered art (Crystal Dynamics / Aspyr; remasters of the PlayStation games), Steam.
+- PlayStation 2: Sly Cooper, Sly Cooper and the Thievius Raccoonus art (Sony Interactive Entertainment / Sucker Punch), PlayStation Store.
+- PlayStation Portable: Kratos, the God of War: Ghost of Sparta US cover (Sony Interactive Entertainment / Ready at Dawn), LaunchBox Games Database.
+- PlayStation Vita: Adol and Dana, Ys VIII: Lacrimosa of DANA art (Nihon Falcom), Steam.
+- Nintendo GameCube: Luigi, Luigi's Mansion group artwork (Nintendo; the Nintendo 3DS re-release's art), Super Mario Wiki.
+- Nintendo Wii: Little Mac, Punch-Out!! artwork (Nintendo), Punch-Out!! Wiki; in a ring drawn for the theme.
+- Arcade (MAME): Fio, Marco and Tarma, Metal Slug Attack Reloaded art (SNK), Steam.
+- Android: "Powered By Android" by JD Hancock (CC BY 3.0, https://creativecommons.org/licenses/by/3.0/, Wikimedia Commons), cropped, with a blurred copy behind it. The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the Creative Commons 3.0 Attribution License. Android is a trademark of Google LLC.
+- Favorites: a wall of this theme's own pictures (credited above) under a gold star drawn for the theme.
 ```
 
 ## Stripes: Characters
