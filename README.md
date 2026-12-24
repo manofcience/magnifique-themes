@@ -126,7 +126,7 @@ Shape Blur, by manofcience: a well-known character from each platform on a round
 - Nintendo GameCube: Luigi, Luigi's Mansion group artwork (Nintendo; the Nintendo 3DS re-release's art), Super Mario Wiki.
 - Nintendo Wii: Little Mac, Punch-Out!! artwork (Nintendo), Punch-Out!! Wiki; in a ring drawn for the theme.
 - Arcade (MAME): Fio, Marco and Tarma, Metal Slug Attack Reloaded art (SNK), Steam.
-- Android: "Powered By Android" by JD Hancock (CC BY 3.0, https://creativecommons.org/licenses/by/3.0/, Wikimedia Commons), cropped, with a blurred copy behind it. The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the Creative Commons 3.0 Attribution License. Android is a trademark of Google LLC.
+- Android: the Android robot in an arcade, a 3D picture made for this theme. The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the Creative Commons 3.0 Attribution License (https://creativecommons.org/licenses/by/3.0/). Android is a trademark of Google LLC.
 - Favorites: a wall of this theme's own pictures (credited above) under a gold star drawn for the theme.
 ```
 
